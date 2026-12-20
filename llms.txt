@@ -4,7 +4,7 @@
 
 - [Home](https://liatniederman.github.io/): proven business impact, services overview, experience, selected clients, FAQ
 - [Services](https://liatniederman.github.io/services.html): Marketing & Growth Capabilities: fractional CMO and marketing leadership, global GTM and positioning, demand generation and distribution, enterprise and product-led growth, and AI marketing
-- [Portfolio](https://liatniederman.github.io/portfolio.html): case studies for BlinqIO, Way2VAT, Sapiens and BladeRanger, plus hardware, software and AI projects featuring HP Indigo, Consumer Physics, BladeRanger and Aquarius Spectrum
+- [Portfolio](https://liatniederman.github.io/portfolio.html): case studies for BlinqIO, Sapiens, Way2VAT, Quicklizard and BladeRanger, plus hardware, software and AI projects featuring HP Indigo, Consumer Physics, BladeRanger and Aquarius Spectrum
 - [About](https://liatniederman.github.io/about.html): in-house and fractional CMO leadership experience, education and languages
 - [Contact](https://liatniederman.github.io/contact.html): book a free intro call, send a message or connect on LinkedIn
 - [LinkedIn](https://www.linkedin.com/in/liatbm)
