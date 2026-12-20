@@ -148,6 +148,10 @@ footer{padding-top:28px;padding-bottom:28px;font-size:13px;color:var(--muted);bo
 .svc-item{padding:18px 0;border-top:1px solid var(--line)}
 .svc-item h3{font-size:19px}
 .svc-item p{color:var(--muted);margin-top:6px;font-size:15px}
+.technology-project-link{display:inline-flex;align-items:center;gap:16px;min-height:40px}
+.technology-project-link img{width:94px;height:30px;object-fit:contain}
+.technology-project-link:hover h3{text-decoration:underline}
+#experience .xp + h2{margin:34px 0 16px}
 
 /* Portfolio page */
 .casefull{border-top:3px solid var(--accent);padding:36px 0;display:grid;grid-template-columns:200px 1fr;gap:45px}
