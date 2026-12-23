@@ -248,3 +248,18 @@ form.msg button{margin-top:20px}
 }
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Thought leadership */
+.thought-leadership-grid{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:32px;align-items:center;text-align:left}
+.thought-leadership-thumbnail{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden}
+.thought-leadership-thumbnail img{display:block;width:100%;height:100%;object-fit:cover}
+.thought-leadership-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:var(--surface);color:var(--green-dark);pointer-events:none}
+.thought-leadership-copy p{margin-top:10px}
+.thought-leadership-meta{color:var(--muted)}
+.btn.thought-leadership-cta{margin-top:16px;background:transparent;color:var(--green);border:1px solid var(--green)}
+.btn.thought-leadership-cta:hover{background:var(--green);color:var(--surface)}
+.fractional-podcast{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}
+.fractional-podcast-question{font-weight:600}
+.fractional-podcast p + p{margin-top:8px}
+.fractional-podcast a{color:var(--accent)}
+@media(max-width:768px){.thought-leadership-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
